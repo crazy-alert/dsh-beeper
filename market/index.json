@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Beeper",
+    "ru": "Beeper"
+  },
+  "description": {
+    "en": "PC speaker alerts for DeepSeek Harness.",
+    "ru": "Оповещения спикером для DeepSeek Harness."
+  },
+  "plugins": [
+    {
+      "name": "@crazy-alert/dsh-beeper",
+      "title": {
+        "en": "Beeper",
+        "ru": "Beeper"
+      },
+      "description": {
+        "en": "Beeps the motherboard PC speaker when DSH asks you to answer a question or approve a tool call, in any session of this profile. Windows only: requires a connected PC speaker, the InpOutx64 driver, and Python 3.",
+        "ru": "Пищит спикером материнской платы, когда DSH просит ответить на вопрос или подтвердить вызов инструмента — в любом сеансе профиля. Только Windows: нужны подключённый PC speaker, драйвер InpOutx64 и Python 3."
+      },
+      "icon": "icons/beeper.svg",
+      "author": "Crazy Alert",
+      "homepage": "https://github.com/crazy-alert/dsh-beeper#readme",
+      "repository": {
+        "url": "https://github.com/crazy-alert/dsh-beeper"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh-plugin",
+          "pc-speaker",
+          "beeper",
+          "windows"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798247907,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/crazy-alert/dsh-beeper",
+            "commit": "a5a3b26faf8c400f41f8f0a48a37ee5299774ab6"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.3"
+          }
+        }
+      ]
+    }
+  ]
+}
