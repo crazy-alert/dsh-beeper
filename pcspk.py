@@ -59,8 +59,11 @@ class PcSpeaker:
         try:
             time.sleep(duration_ms / 1000.0)
         finally:
+            # Always clear the gate. Never restore the previously read value:
+            # another beep may have started after we read `old`, and restoring
+            # its "speaker on" bits would leave the PC speaker latched on
+            # forever once every process has exited.
             self._write(0x61, old & ~0x03)
-            self._write(0x61, old)
 
     def off(self):
         self._write(0x61, self._read(0x61) & ~0x03)
