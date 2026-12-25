@@ -1,0 +1,49 @@
+{
+  "name": "@crazy-alert/dsh-beeper",
+  "version": "1.0.0",
+  "description": "Beeps the motherboard PC speaker whenever DeepSeek Harness asks for an answer.",
+  "license": "MIT",
+  "type": "module",
+  "author": "Crazy Alert",
+  "homepage": "https://github.com/crazy-alert/dsh-beeper#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/crazy-alert/dsh-beeper.git"
+  },
+  "bugs": {
+    "url": "https://github.com/crazy-alert/dsh-beeper/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "pc-speaker",
+    "beeper",
+    "windows"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.3"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "pcspk.py",
+    "inpoutx64.dll",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README_EN.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "tools"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

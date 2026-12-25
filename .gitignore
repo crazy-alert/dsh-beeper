@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+node_modules/
+*.log
+tools/install_log.txt
+tools/uninstall_log.txt
+.DS_Store
+Thumbs.db

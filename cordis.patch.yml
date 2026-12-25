@@ -1,0 +1,3 @@
+- insert:
+    - id: beeper
+      name: '@crazy-alert/dsh-beeper'

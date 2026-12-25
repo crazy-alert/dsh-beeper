@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Beeper",
+    "description": "Beeps the motherboard PC speaker when DSH asks you to answer a question or approve a tool call, in any session of this profile. Windows only: requires a connected PC speaker, the InpOutx64 driver, and Python 3."
+  }
+}
